@@ -1,0 +1,4 @@
+// Tout est négatif. Solution: tout à 0.
+p cnf 3 2
+-1 -2 0
+-1 -3 0

@@ -1,0 +1,6 @@
+// Interdit 00, 01, 10 et 11. Aucune issue.
+p cnf 2 4
+1 2 0
+-1 2 0
+1 -2 0
+-1 -2 0

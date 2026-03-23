@@ -1,0 +1,4 @@
+// Tout est positif. Solution: tout à 1.
+p cnf 3 2
+1 2 0
+2 3 0
